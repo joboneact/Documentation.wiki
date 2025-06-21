@@ -20,7 +20,7 @@ By following these steps, you can set up a robust development environment that e
 AI-generated answer. Please verify critical facts.
 
 
-Getting Started with Python in VS Code
+# Getting Started with Python in VS Code
 https://code.visualstudio.com/docs/python/python-tutorial
 ...
 excerpt - click link above for inline links
